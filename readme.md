@@ -77,3 +77,6 @@ The CNN is tuned using early-stage versus late-stage validation accuracy. The RU
 ## Questions
 
 For questions about dataset preparation, MATLAB scripts, or experimental outputs, [open a GitHub issue](https://github.com/hedayet13/Bearing-fault-diagnosis-and-RUL-prediction--NASA-IMS-Data/issues).
+
+## Publication link
+[Frequency-domain-based Bayesian-optimized 1-D CNN feature learning for integrated bearing fault diagnosis and remaining useful life prediction](https://doi.org/10.1007/s00170-026-19641-x), *The International Journal of Advanced Manufacturing Technology* (2026).
